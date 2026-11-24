@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="portBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b1a"/>
+      <stop offset="50%" stop-color="#0c1633"/>
+      <stop offset="100%" stop-color="#030610"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#portBg)"/>
+
+  <!-- Browser Window -->
+  <g transform="translate(160, 60)">
+    <rect width="480" height="380" rx="16" fill="#0a1226" stroke="#2c67ed" stroke-width="1.8"/>
+    <rect width="480" height="36" rx="16" fill="#050a16"/>
+    <circle cx="22" cy="18" r="5" fill="#ef4444"/>
+    <circle cx="38" cy="18" r="5" fill="#f59e0b"/>
+    <circle cx="54" cy="18" r="5" fill="#10b981"/>
+    <text x="240" y="23" font-family="monospace" font-size="10" fill="#93c5fd" text-anchor="middle">pinkman.space/portfolio</text>
+
+    <!-- Mini Cosmic Hero inside -->
+    <g transform="translate(40, 60)">
+      <!-- Avatar Circle -->
+      <circle cx="50" cy="50" r="32" fill="#13234d" stroke="#2c67ed" stroke-width="2"/>
+      <text x="50" y="58" font-family="sans-serif" font-size="28" text-anchor="middle">👨‍💻</text>
+
+      <!-- Welcome text -->
+      <rect x="100" y="24" width="150" height="18" rx="6" fill="#1e293b"/>
+      <text x="108" y="36" font-family="monospace" font-size="9" fill="#38bdf8">Halo, Dunia! 👋</text>
+
+      <text x="100" y="65" font-family="sans-serif" font-weight="900" font-size="18" fill="#ffffff">Akhmad Kasyfil Warist</text>
+      <text x="100" y="85" font-family="sans-serif" font-size="11" fill="#93c5fd">Mahasiswa Teknik Informatika • UNIBA Madura</text>
+    </g>
+
+    <!-- Mini Cards -->
+    <g transform="translate(40, 180)">
+      <rect width="185" height="150" rx="12" fill="#070c1c" stroke="#1e293b"/>
+      <text x="20" y="35" font-family="sans-serif" font-weight="bold" font-size="13" fill="#ffffff">🚀 Proyek Latihan</text>
+      <text x="20" y="60" font-family="sans-serif" font-size="11" fill="#94a3b8">• Kalkulator Web</text>
+      <text x="20" y="85" font-family="sans-serif" font-size="11" fill="#94a3b8">• To-Do List Harian</text>
+      <text x="20" y="110" font-family="sans-serif" font-size="11" fill="#94a3b8">• Portofolio Sederhana</text>
+
+      <rect x="215" y="0" width="185" height="150" rx="12" fill="#070c1c" stroke="#2c67ed" stroke-width="1.2"/>
+      <text x="235" y="35" font-family="sans-serif" font-weight="bold" font-size="13" fill="#38bdf8">⚡ Sedang Dipelajari</text>
+      <text x="235" y="60" font-family="sans-serif" font-size="11" fill="#cbd5e1">• HTML &amp; CSS Dasar</text>
+      <text x="235" y="85" font-family="sans-serif" font-size="11" fill="#cbd5e1">• JavaScript Dasar</text>
+      <text x="235" y="110" font-family="sans-serif" font-size="11" fill="#cbd5e1">• React &amp; Tailwind</text>
+    </g>
+  </g>
+</svg>

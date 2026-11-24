@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="todoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1226"/>
+      <stop offset="50%" stop-color="#0e1d3b"/>
+      <stop offset="100%" stop-color="#050a14"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#todoBg)"/>
+
+  <g transform="translate(180, 50)">
+    <!-- App Container -->
+    <rect width="440" height="400" rx="20" fill="#0a1224" stroke="#2c67ed" stroke-width="2"/>
+    
+    <!-- Header -->
+    <rect width="440" height="40" rx="20" fill="#060c18"/>
+    <circle cx="25" cy="20" r="5" fill="#ef4444"/>
+    <circle cx="42" cy="20" r="5" fill="#f59e0b"/>
+    <circle cx="59" cy="20" r="5" fill="#10b981"/>
+    <text x="220" y="25" font-family="sans-serif" font-weight="bold" font-size="11" fill="#93c5fd" text-anchor="middle">To-Do List Harian</text>
+
+    <!-- Input Box -->
+    <g transform="translate(25, 60)">
+      <rect width="290" height="44" rx="10" fill="#050914" stroke="#1e293b"/>
+      <text x="15" y="27" font-family="sans-serif" font-size="12" fill="#64748b">Tambah tugas baru...</text>
+      
+      <rect x="300" y="0" width="90" height="44" rx="10" fill="#2c67ed"/>
+      <text x="345" y="27" font-family="sans-serif" font-weight="bold" font-size="12" fill="#ffffff" text-anchor="middle">+ Tambah</text>
+    </g>
+
+    <!-- Task List Items -->
+    <g transform="translate(25, 125)">
+      <!-- Item 1 (Done) -->
+      <g transform="translate(0, 0)">
+        <rect width="390" height="52" rx="12" fill="#070d1c" stroke="#10b981" stroke-width="1.2"/>
+        <circle cx="26" cy="26" r="10" fill="#10b981"/>
+        <text x="26" y="30" font-family="sans-serif" font-weight="bold" font-size="12" fill="#ffffff" text-anchor="middle">✓</text>
+        <text x="50" y="30" font-family="sans-serif" font-size="13" fill="#94a3b8" text-decoration="line-through">Belajar dasar tag HTML &amp; CSS</text>
+      </g>
+
+      <!-- Item 2 (Done) -->
+      <g transform="translate(0, 64)">
+        <rect width="390" height="52" rx="12" fill="#070d1c" stroke="#10b981" stroke-width="1.2"/>
+        <circle cx="26" cy="26" r="10" fill="#10b981"/>
+        <text x="26" y="30" font-family="sans-serif" font-weight="bold" font-size="12" fill="#ffffff" text-anchor="middle">✓</text>
+        <text x="50" y="30" font-family="sans-serif" font-size="13" fill="#94a3b8" text-decoration="line-through">Latihan JavaScript DOM Manipulation</text>
+      </g>
+
+      <!-- Item 3 (Active) -->
+      <g transform="translate(0, 128)">
+        <rect width="390" height="52" rx="12" fill="#0d1730" stroke="#2c67ed" stroke-width="1.5"/>
+        <circle cx="26" cy="26" r="10" fill="none" stroke="#2c67ed" stroke-width="2"/>
+        <text x="50" y="31" font-family="sans-serif" font-weight="600" font-size="13" fill="#ffffff">Mengerjakan tugas Algoritma Kampus UNIBA</text>
+        <rect x="325" y="18" width="50" height="18" rx="6" fill="#2c67ed" opacity="0.3"/>
+        <text x="350" y="31" font-family="sans-serif" font-size="9" fill="#38bdf8" text-anchor="middle">Kuliah</text>
+      </g>
+
+      <!-- Item 4 (Active) -->
+      <g transform="translate(0, 192)">
+        <rect width="390" height="52" rx="12" fill="#070d1c" stroke="#1e293b"/>
+        <circle cx="26" cy="26" r="10" fill="none" stroke="#64748b" stroke-width="2"/>
+        <text x="50" y="31" font-family="sans-serif" font-size="13" fill="#cbd5e1">Eksplorasi komponen dasar React.js</text>
+      </g>
+    </g>
+  </g>
+</svg>
