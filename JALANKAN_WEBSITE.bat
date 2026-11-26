@@ -1,9 +1,9 @@
 @echo off
-title Menjalankan Website Portfolio - Akhmad Kasyfil Warist
+title Menjalankan Website Portfolio - Alfari.my.id Replica
 color 0B
 cls
 echo ================================================================
-echo    MEMULAI SERVER WEBSITE PORTFOLIO (PINKMAN.SPACE)
+echo    MEMULAI SERVER WEBSITE PORTFOLIO (ALFARI.MY.ID REPLICA)
 echo ================================================================
 echo.
 echo Sedang menyiapkan server lokal...
@@ -14,12 +14,12 @@ start http://localhost:3000
 
 echo.
 echo Server sedang berjalan! Jangan tutup jendela hitam ini selama
-echo Anda ingin melihat atau mengedit website.
+echo Anda ingin membuka atau melihat website.
 echo.
 echo Tekan Ctrl + C jika ingin mematikan server.
 echo ================================================================
 echo.
 
-npm run dev
+npx vite --port 3000
 
 pause

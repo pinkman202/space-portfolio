@@ -1,100 +1,52 @@
-# 🌌 Cosmic Space Portfolio Website
+# 🚀 Website Portfolio Alfari.my.id (Replika 100% Persis)
 
-Website portfolio personal bertema luar angkasa (*dark mode space theme*) dengan background hitam pekat, animasi canvas bintang berkelip & meteor jatuh, navbar melayang berefek glow biru `#2c67ed`, efek mengetik otomatis (*typewriter*), section About Me, Portfolio interaktif dengan tab, dan form kontak dengan perayaan konfeti.
-
----
-
-## 🚀 Fitur Utama
-
-1. **Tema Kosmik Luar Angkasa (Dark Mode)**:
-   - Background canvas interaktif dengan 150+ bintang berkelip (*twinkling stars*).
-   - Efek meteor / bintang jatuh (*shooting stars*) dinamis dengan ekor bercahaya.
-   - Efek paralaks interaktif yang mengikuti pergerakan kursor mouse.
-   - Efek nebula bercahaya radial multi-layer.
-
-2. **Floating Navbar (Melayang di Tengah Atas)**:
-   - Dock capsule melayang dengan efek glow biru neon `#2c67ed`.
-   - Indikator aktif animasi menggunakan Framer Motion.
-   - Smooth scroll otomatis ke setiap section.
-   - Menu responsif untuk tampilan mobile/smartphone.
-
-3. **Halaman Utama (Hero Section)**:
-   - Nama besar dengan teks gradien kosmik dan glow.
-   - Animasi **Typewriter** dinamis bergantian: `"Junior Developer"`, `"Tech Enthusiast"`, `"Frontend Explorer"`, dll.
-   - Tombol Call-to-Action: *Jelajahi Portfolio*, *Hubungi Saya*, dan *Unduh Profil*.
-   - Widget status ketersediaan kerja & scroll indicator kosmik.
-
-4. **Section About Me**:
-   - Foto profil dengan cincin orbit kosmik berputar (*celestial orbiting ring*).
-   - Riwayat Pendidikan (Akademis, Bootcamp, SMA).
-   - Pengalaman Kerja & Magang dengan badge teknologi.
-   - Statistik Project (*15+ Project*, *2+ Tahun Belajar*, *12+ Tech Stack*, *100% Dedikasi*).
-
-5. **Section Portfolio (3 Tab Interaktif)**:
-   - **Projects**: Filter kategori (*Web App, Frontend, UI/UX*), kartu proyek interaktif, tautan demo/GitHub, dan popup modal detail proyek.
-   - **Certificates**: Kredensial sertifikasi terverifikasi (Dicoding, freeCodeCamp, Google) lengkap dengan ID kredensial & modal pratinjau.
-   - **Tech Stack**: Grid keahlian (Frontend, Backend, Tools) dengan level mahir/menengah dan badge warna.
-
-6. **Section Kontak & Footer**:
-   - Form kontak interaktif dengan validasi dan efek perayaan kosmik (*canvas-confetti* saat transmisi pesan berhasil).
-   - Tautan media sosial bercahaya (GitHub, LinkedIn, Instagram, Twitter/X).
-   - Kartu email langsung dengan tombol *copy-to-clipboard*.
-   - Footer dengan tombol *Kembali ke Atas*.
+Website portfolio interaktif dengan tema dark mode futuristik yang dibuat **sama persis** dengan [https://www.alfari.my.id/](https://www.alfari.my.id/).
 
 ---
 
-## 🛠️ Tech Stack
+## ✨ Fitur & Animasi Utama yang Dimiliki:
 
-- **React 18**
-- **Vite**
-- **Tailwind CSS** (Warna aksen utama: `#2c67ed`)
-- **Framer Motion** (Animasi transisi, hover, tab layout)
-- **Lucide React** (Ikon modern futuristik)
-- **Canvas-Confetti**
+1. **Welcome Screen / Preloader**:
+   - Penghitung persentase memuat layar penuh dengan font display besar dan progress bar neon biru.
+2. **Interactive 3D Lanyard & Ambient Orbs**:
+   - Orbs ambient blur dinamis dengan GSAP dan partikel bintang di latar belakang.
+3. **Floating Glass Navbar**:
+   - Menu melayang dengan efek glassmorphism, indikator active pill, tombol mute/unmute SFX Audio Synthesizer, dan toggle menu responsif untuk mobile.
+4. **Hero Section**:
+   - Headline `Welcome to My Portfolio` dengan gradien warna biru `#2c67ed` dan cyan `#38bdf8`.
+   - Efek mengetik otomatis (*Typewriter Effect*).
+   - Tombol `Lihat Projek`, `Hubungi Saya`, dan tautan sosial media (GitHub, Instagram, TikTok).
+5. **About Me Section**:
+   - Kartu potret interaktif dengan efek spotlight kostum Spider-Man dan cincin orbit bercahaya.
+   - Penjelasan biografi profesional.
+6. **Education & Experience**:
+   - Kartu riwayat pendidikan (SMK Texmaco Semarang, MTs Muhammadiyah Jayapura) dan pengalaman (Universitas STEKOM).
+   - Statistik portfolio interaktif dengan shader border metal cair.
+7. **Spotify Playlist Section**:
+   - Pemutar lagu Spotify interaktif langsung terintegrasi ke playlist pilihan.
+8. **Portfolio (4 Tab Interaktif)**:
+   - **Projects**: Kartu proyek 3D (CYBER GYZN, Bot Generate Artikel, Manajemen Data Siswa) lengkap dengan halaman detail proyek `/project/:nama`.
+   - **Certificates**: Penampil sertifikat digital terverifikasi dengan modal pratinjau.
+   - **Achievements**: Piagam penghargaan kejuaraan.
+   - **Tech Stack**: 15 ikon teknologi dengan efek border glow dinamis mengikuti kursor mouse.
+9. **Contact & Komentar Interaktif**:
+   - Form pengiriman pesan langsung dan kotak komentar interaktif.
+10. **Footer**:
+    - Navigasi lengkap, link sosial media, copyright, dan tombol *Kembali ke Atas*.
 
 ---
 
-## 💻 Cara Menjalankan
+## 💻 Cara Menjalankan Website:
 
-Jalankan perintah berikut di terminal:
+### Cara Paling Cepat (1 Klik):
+Cukup klik 2 kali file **`JALANKAN_WEBSITE.bat`**. Browser akan otomatis terbuka menampilkan website di `http://localhost:3000`.
 
+### Cara Lewat Terminal:
 ```bash
-# Menjalankan server pengembangan (Development mode)
 npm run dev
-
-# Membangun versi produksi (Build)
-npm run build
-
-# Menjalankan preview hasil build
-npm run preview
 ```
-
-Secara default, website akan aktif di `http://localhost:3000` (atau port yang ditentukan Vite).
 
 ---
 
-## 📁 Struktur Berkas
-
-```
-portofolio/
-├── src/
-│   ├── components/
-│   │   ├── CosmicBackground.jsx   # Animasi canvas bintang & meteor
-│   │   ├── Navbar.jsx             # Navbar melayang dengan glow biru
-│   │   ├── Hero.jsx               # Nama besar & teks typewriter
-│   │   ├── About.jsx              # Profil, pendidikan, pengalaman, statistik
-│   │   ├── Portfolio.jsx          # Tab Projects, Certificates, Tech Stack
-│   │   ├── ProjectModal.jsx       # Modal detail project
-│   │   ├── CertificateModal.jsx   # Modal kredensial sertifikat
-│   │   ├── Contact.jsx            # Form kontak & media sosial
-│   │   └── Footer.jsx             # Footer & back to top
-│   ├── data/
-│   │   └── portfolioData.js       # Data teks, proyek, sertifikat, & media sosial
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── index.html
-├── tailwind.config.js
-├── vite.config.js
-└── package.json
-```
+## 📤 Cara Upload ke GitHub:
+Klik 2 kali file **`UPLOAD_KE_GITHUB.bat`** untuk langsung mengunggah seluruh kodingan ke repository `https://github.com/pinkman202/space-portofolio`.
