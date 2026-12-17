@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow — Task Tracker | Akhmad Kasyfil Warits</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="ambient-glow ambient-glow-left" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow-right" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <nav class="top-bar" aria-label="Navigasi proyek">
+        <a href="/#Portofolio" class="nav-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m12 19-7-7 7-7"></path>
+            <path d="M19 12H5"></path>
+          </svg>
+          <span>Kembali ke Portofolio</span>
+        </a>
+
+        <a
+          href="https://github.com/pinkman202/space-portfolio/tree/main/projects/task-tracker"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-btn nav-btn-gold"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+          <span>Source Code GitHub</span>
+        </a>
+      </nav>
+
+      <header class="hero-card">
+        <div class="hero-copy">
+          <span class="eyebrow">Simple Web Project &bull; HTML, CSS &amp; JavaScript</span>
+          <h1>TaskFlow Tracker</h1>
+          <p>
+            Aplikasi manajemen tugas sederhana buatan <strong>Akhmad Kasyfil Warits</strong> untuk mencatat prioritas kuliah, proyek koding, dan aktivitas harian dengan penyimpanan otomatis di browser (<code>localStorage</code>).
+          </p>
+        </div>
+
+        <div class="stats-grid" aria-label="Statistik tugas">
+          <div class="stat-pill">
+            <span class="stat-label">Total</span>
+            <strong id="stat-total" class="stat-value">0</strong>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-label">Aktif</span>
+            <strong id="stat-active" class="stat-value">0</strong>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-label">Selesai</span>
+            <strong id="stat-done" class="stat-value stat-gold">0</strong>
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-header">
+            <span>Progres Penyelesaian</span>
+            <span id="progress-percent" class="progress-percent">0%</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+      </header>
+
+      <main class="workspace-card">
+        <form id="task-form" class="task-form" autocomplete="off">
+          <div class="input-group input-main">
+            <label for="task-title">Tugas Baru</label>
+            <input
+              id="task-title"
+              type="text"
+              placeholder="Contoh: Push update tugas ke GitHub..."
+              maxlength="120"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="task-category">Kategori</label>
+            <select id="task-category">
+              <option value="Kuliah">Kuliah</option>
+              <option value="Koding">Koding</option>
+              <option value="Pribadi">Pribadi</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="task-priority">Prioritas</label>
+            <select id="task-priority">
+              <option value="Tinggi">Tinggi</option>
+              <option value="Sedang" selected>Sedang</option>
+              <option value="Rendah">Rendah</option>
+            </select>
+          </div>
+
+          <button type="submit" class="add-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="M12 5v14"></path>
+            </svg>
+            <span>Tambah</span>
+          </button>
+        </form>
+
+        <div class="toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter status tugas">
+            <button type="button" class="filter-tab is-active" data-filter="all">Semua</button>
+            <button type="button" class="filter-tab" data-filter="active">Aktif</button>
+            <button type="button" class="filter-tab" data-filter="done">Selesai</button>
+          </div>
+
+          <div class="toolbar-right">
+            <input
+              id="task-search"
+              type="search"
+              class="search-input"
+              placeholder="Cari tugas..."
+              aria-label="Cari tugas"
+            />
+            <button type="button" id="clear-done-btn" class="clear-btn">
+              Hapus Selesai
+            </button>
+          </div>
+        </div>
+
+        <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <p id="empty-message">Belum ada tugas pada filter ini.</p>
+          <button type="button" id="reset-demo-btn" class="reset-btn">Muat Contoh Tugas</button>
+        </div>
+      </main>
+
+      <footer class="app-footer">
+        <span>Dibangun oleh Pinkman &bull; <a href="https://github.com/pinkman202/space-portfolio" target="_blank" rel="noopener noreferrer">github.com/pinkman202/space-portfolio</a></span>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
