@@ -9,7 +9,7 @@ Repository GitHub: [https://github.com/pinkman202/space-portfolio](https://githu
 ## Fitur Utama
 
 1. **Interactive 3D Lanyard & ID Card**: Kartu identitas 3D interaktif yang dapat digeser.
-2. **About Me & Black Suit Overlay**: Foto profil dengan efek hover interaktif.
+2. **About Me & Sunglasses Hover**: Foto profil dengan efek hover interaktif memakai kacamata hitam.
 3. **Education & Portfolio Stats**: Riwayat pendidikan (UNIBA Madura & SMAN 1 Arjasa) beserta ringkasan statistik proyek.
 4. **Spotify Playlist Integration**: Pemutar playlist Spotify langsung di dalam halaman.
 5. **Portfolio & Tech Stack**:
